@@ -37,6 +37,11 @@ The dashboard provides an overview of supermarket sales and profitability.
 Sales trends can be monitored over multiple years.
 City-wise and region-wise visualizations help compare performance.
 Product categories and subcategories provide insights into business performance.
+project files:
+- "Excel Dataset" 
+- "Power BI Dashboard" 
+- "Dashboard Screenshot"
+
 📝 Conclusion
 
 This project demonstrates how Microsoft Power BI can transform supermarket sales data into meaningful visual insights. It helps users understand business performance and supports data-driven decision-making.
